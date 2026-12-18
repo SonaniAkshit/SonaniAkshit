@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img width="100%" src="./profile/cards/about-dark.svg" alt="About: 2026-12-17 Build my AI portfolio with Next.js. 2026-12-03 Create my applied AI learning hub. 2025-08-01 Build a university chatbot with Django and PyTorch. 2024-08-30 Join GitHub as SonaniAkshit"></picture>
+<a href="https://github.com/SonaniAkshit?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img width="100%" src="./profile/cards/about-dark.svg" alt="Recent commits. f769d7b SonaniAkshit Upgrade README to dynamic GitHub activity 2026-12-18. 22ef84a SonaniAkshit delete all 2026-12-18. 922c482 SonaniAkshit delete all 2026-12-18. 8497f8e SonaniAkshit Build square profile cards 2026-12-18. 917d538 SonaniAkshit delete all 2026-12-18"></picture></a>
 </p>
 
 <p align="center">
@@ -13,26 +13,26 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Sample data · Commits 286, PRs 18, Issues 7, Stars 24, Repos 16, followers 12"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Sample data Python 47%, Java 20%, PHP 13%, HTML 10%, CSS 6%, JavaScript 4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Public GitHub · Commits 54, PRs 0, Issues 0, Stars 73, Repos 16, followers 14"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Public code PHP 30%, Java 25%, HTML 17%, CSS 16%, Python 5%, Other 7%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Sample data · 1362 contributions, current streak 0 days, longest 22 days Jul 15 - Aug 5"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 56 contributions, current streak 2 days, longest 2 days Dec 17 - Dec 18"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-light.svg"><img width="100%" src="./profile/cards/projects-dark.svg" alt="Selected projects"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-light.svg"><img width="100%" src="./profile/cards/projects-dark.svg" alt="Recently pushed projects"></picture>
 </p>
 
 <p align="center">
-<a href="https://github.com/SonaniAkshit/university-chatbot-web"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img width="49%" src="./profile/cards/project-1-dark.svg" alt="University Chatbot · Classifies student questions and routes unanswered ones for review. Python, PyTorch, NLP, Django"></picture></a>
-<a href="https://github.com/SonaniAkshit/books-rating-review-python-django"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img width="49%" src="./profile/cards/project-2-dark.svg" alt="Book Reviews · Lets readers explore books, rate titles and publish reviews. Python, Django, Auth"></picture></a>
+<a href="https://github.com/SonaniAkshit/akshit-sonani-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img width="49%" src="./profile/cards/project-1-dark.svg" alt="akshit-sonani-portfolio · Last push on 2026-12-17 · 0 stars"></picture></a>
+<a href="https://github.com/SonaniAkshit/coding-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img width="49%" src="./profile/cards/project-2-dark.svg" alt="coding-solutions · Coding solutions auto-synced by PushMyCode · 0 stars"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/SonaniAkshit/bookstore-jspservlet"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img width="49%" src="./profile/cards/project-3-dark.svg" alt="Online Bookstore · Connects a book catalog and shopping cart to an admin dashboard. Java, JSP, Servlets, MySQL"></picture></a>
-<a href="https://github.com/SonaniAkshit/e-commerce-clothstore-system-php"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img width="49%" src="./profile/cards/project-4-dark.svg" alt="Fashion Fusion · Lets shoppers filter clothing and manage a cart while admins edit the catalog. PHP, MySQL, CRUD"></picture></a>
+<a href="https://github.com/SonaniAkshit/university-chatbot-web"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img width="49%" src="./profile/cards/project-3-dark.svg" alt="university-chatbot-web · A practical chatbot for handling common university-related questions. It uses a custom intent-classification model bu... · 4 stars"></picture></a>
+<a href="https://github.com/SonaniAkshit/oracle"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg"><img width="49%" src="./profile/cards/project-4-dark.svg" alt="oracle · Last push on 2025-12-20 · 4 stars"></picture></a>
 </p>
 
 <p align="center">
@@ -43,5 +43,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img width="100%" src="./profile/cards/footer-dark.svg" alt="git push origin main · Everything up-to-date"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img width="100%" src="./profile/cards/footer-dark.svg" alt="Calendar through 2026-12-18"></picture>
 </p>
