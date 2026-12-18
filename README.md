@@ -1,107 +1,51 @@
-<h1 align="center">Hey there! I'm Akshit Sonani <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"></h1>
-
-<p align="center"><i>Machine Learning & Data Science | Python Developer</i></p>
-
-I work on Machine Learning, Data Science and backend development. My focus is on building practical, end-to-end solutions: analyzing data, developing models and turning ideas into working applications. I’m currently growing my skills through hands-on projects in Python, SQL and modern ML frameworks.
-
-I’m comfortable working across the stack, but my main strength lies in **ML, analytics and backend logic**.
-
-## 🔧 **Core Skills**
-
-### **Machine Learning & Data Science**
-- Python, NumPy, Pandas, Matplotlib, Seaborn  
-- Scikit-learn, TensorFlow, PyTorch  
-- EDA, feature engineering, model development  
-- End-to-end ML workflows  
-
-### **Software & Backend Development**
-- Python (advanced), Java, C/C++, PHP  
-- Django, REST APIs  
-- SQL, MySQL, MongoDB, PostgreSQL, Oracle  
-
-### **Tools**
-- Git, GitHub, Linux, VS Code  
-- Jupyter Notebook, Kaggle  
-
-
-## 📌 **Selected Projects**
-
-### **1. University Chatbot (Python + ML + Django)**
-A complete chatbot system with intent classification, NLP preprocessing and a Django-based web interface.  
-**Repo:** [university-chatbot-web](https://github.com/SonaniAkshit/university-chatbot-web)
-
-### **2. Books Rating & Review System (Django)**
-An end-to-end Django application for book ratings, user reviews and authentication.  
-**Repo:** [books-rating-review-python-django](https://github.com/SonaniAkshit/books-rating-review-python-django)
-
-### **3. E-Commerce Cloth Store (PHP + MySQL)**
-A full web application with cart, product filters, admin panel and CRUD operations.  
-**Repo:** [e-commerce-clothstore-system-php](https://github.com/SonaniAkshit/e-commerce-clothstore-system-php)
-
-### **4. Online Bookstore (JSP + Servlet + MySQL)**
-A complete bookstore management system with login, book catalog, cart and admin controls.  
-**Repo:** [bookstore-jspservlet](https://github.com/SonaniAkshit/bookstore-jspservlet)
-
-
-## 📊 **GitHub & LeetCode Activity**
+<img src="./assets/akshit.svg" width="100%" alt="Akshit Sonani, Applied AI and GenAI Engineer. Open to roles in Bengaluru. Python, machine learning and backend development.">
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=SonaniAkshit&theme=dark&cache_seconds=1" />
+  <a href="https://www.linkedin.com/in/akshit-sonani"><img height="36" src="./assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:sonaniakshit684@gmail.com"><img height="36" src="./assets/email.svg" alt="Email Akshit"></a>
+  <a href="https://www.kaggle.com/akshitsonani"><img height="36" src="./assets/kaggle.svg" alt="Kaggle"></a>
+  <a href="https://leetcode.com/SonaniAkshit"><img height="36" src="./assets/leetcode.svg" alt="LeetCode"></a>
 </p>
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/SonaniAkshit?theme=dark" />
-</p>
+I build Python applications that put machine learning to work. My [university chatbot](https://github.com/SonaniAkshit/university-chatbot-web) started with a simple question: can a model tell what a student needs, even when they phrase it differently?
 
+## Selected work
 
-## 🎯 **What I'm Working On Now**
-- Strengthening core ML concepts  
-- Building real DS/ML projects  
-- Practicing problem-solving through Python and DSA  
-- Preparing for my Data Science career path  
+### [University Chatbot ↗](https://github.com/SonaniAkshit/university-chatbot-web)
 
+A PyTorch model classifies student questions by intent. The Django app keeps a chat history and gives administrators a place to review unanswered questions and update the available responses.
 
-## 📫 **Connect With Me**
+[Explore the notebook](https://github.com/SonaniAkshit/university-chatbot-notebook) · [Try the console version](https://github.com/SonaniAkshit/university-chatbot-console) · [Inspect the web app](https://github.com/SonaniAkshit/university-chatbot-web)
 
-<p align="center">
+| Project | What I built | Tools |
+| :--- | :--- | :--- |
+| [Book Reviews](https://github.com/SonaniAkshit/books-rating-review-python-django) | Readers can browse books, rate them and publish reviews from their accounts. | Python, Django |
+| [Online Bookstore](https://github.com/SonaniAkshit/bookstore-jspservlet) | A book catalog, shopping cart and admin controls. | Java, JSP, MySQL |
+| [Fashion Fusion](https://github.com/SonaniAkshit/e-commerce-clothstore-system-php) | Shoppers can filter clothing and manage a cart. Admins can edit the catalog. | PHP, MySQL |
 
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/akshit-sonani" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
-  </a>
+[Browse all repositories →](https://github.com/SonaniAkshit?tab=repositories) · [Portfolio files →](https://github.com/SonaniAkshit/akshit-sonani-portfolio)
 
-  <!-- Kaggle -->
-  <a href="https://www.kaggle.com/akshitsonani" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="45" />
-  </a>
+## What I’m exploring
 
-  <!-- GitHub -->
-  <a href="https://github.com/SonaniAkshit" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="45" />
-  </a>
+- **Document search** · Can a reader trace each answer to a specific passage? I’m studying retrieval and citations with LangChain and LlamaIndex.
+- **AI agents** · Where should a workflow stop for human approval? I’m exploring LangGraph, Google ADK and MCP.
+- **LLM evaluation** · Did a prompt change improve results? I’m learning to compare answers on a fixed set of questions and track runs with MLflow.
 
-  <!-- LeetCode -->
-  <a href="https://leetcode.com/SonaniAkshit" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="45" />
-  </a>
+## Tools I use
 
-  <!-- X (Twitter) -->
-  <a href="https://x.com/akshit_sonani_" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" width="45" />
-  </a>
+| Area | Stack |
+| :--- | :--- |
+| Languages | `Python` `SQL` `Java` `PHP` |
+| Machine learning | `PyTorch` `scikit-learn` `TensorFlow` |
+| Analysis | `pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter` |
+| Backend & storage | `Django` `REST APIs` `MySQL` `PostgreSQL` `MongoDB` |
+| Development | `Git` `Linux` `VS Code` |
 
-  <!-- Instagram -->
-  <a href="https://instagram.com/akshit.ds" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" width="45" />
-  </a>
+<details>
+<summary>More of my learning path</summary>
 
-  <!-- Email -->
-  <a href="mailto:sonaniakshit684@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="45" />
-  </a>
+I’m working through transformers, prompt and context engineering, and the basics of fine-tuning. For deployment, I’m learning FastAPI, Streamlit, Docker and AWS.
 
-</p>
+[Python & DSA practice](https://github.com/SonaniAkshit/coding-solutions) · [Java design patterns](https://github.com/SonaniAkshit/design-pattern) · [Core Java](https://github.com/SonaniAkshit/Core-Java)
 
-## 💬 **Quote**
-> “Build something that works. Everything else is decoration.”
-
+</details>
