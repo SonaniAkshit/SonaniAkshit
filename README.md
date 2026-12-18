@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Sample data · Commits 286, PRs 18, Issues 7, Stars 24, Repos 16, followers 12"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Sample data Python 47%, Java 20%, PHP 13%, HTML 10%, CSS 6%, JavaScript 4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Public GitHub · Commits 51, PRs 0, Issues 0, Stars 73, Repos 16, followers 14"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Public code PHP 30%, Java 25%, HTML 17%, CSS 16%, Python 5%, Other 7%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Sample data · 1362 contributions, current streak 0 days, longest 22 days Jul 15 - Aug 5"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 53 contributions, current streak 2 days, longest 2 days Dec 17 - Dec 18"></picture>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-<a href="https://instagram.com/akshit.sonani"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg"><img width="23%" src="./profile/cards/link-1-dark.svg" alt="Instagram"></picture></a>
+<a href="https://instagram.com/akshit.ds"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg"><img width="23%" src="./profile/cards/link-1-dark.svg" alt="Instagram"></picture></a>
 <a href="https://github.com/SonaniAkshit"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg"><img width="23%" src="./profile/cards/link-2-dark.svg" alt="GitHub"></picture></a>
 <a href="https://www.linkedin.com/in/akshit-sonani"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg"><img width="23%" src="./profile/cards/link-3-dark.svg" alt="LinkedIn"></picture></a>
 <a href="mailto:sonaniakshit684@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-4-light.svg"><img width="23%" src="./profile/cards/link-4-dark.svg" alt="Email"></picture></a>
