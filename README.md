@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 62 contributions, current streak 3 days, longest 3 days Dec 17 - Dec 19"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 60 contributions, current streak 3 days, longest 3 days Dec 17 - Dec 19"></picture>
 </p>
 
 <p align="center">
@@ -43,5 +43,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img width="100%" src="./profile/cards/footer-dark.svg" alt="Calendar through 2026-12-19"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img width="100%" src="./profile/cards/footer-dark.svg" alt="Calendar through 2026-12-20"></picture>
 </p>
