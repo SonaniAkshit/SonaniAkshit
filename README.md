@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Public GitHub · Commits 111, PRs 0, Issues 0, Stars 73, Repos 16, followers 14"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Public GitHub · Commits 112, PRs 0, Issues 0, Stars 73, Repos 16, followers 14"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Public code PHP 29%, Java 24%, HTML 16%, CSS 16%, Python 5%, Other 10%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 117 contributions, current streak 23 days, longest 23 days Nov 29 - Dec 21"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 118 contributions, current streak 24 days, longest 24 days Nov 29 - Dec 22"></picture>
 </p>
 
 <p align="center">
@@ -43,5 +43,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img width="100%" src="./profile/cards/footer-dark.svg" alt="Calendar through 2026-12-21"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img width="100%" src="./profile/cards/footer-dark.svg" alt="Calendar through 2026-12-22"></picture>
 </p>
