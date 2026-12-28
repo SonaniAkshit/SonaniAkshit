@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/SonaniAkshit?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img width="100%" src="./profile/cards/about-dark.svg" alt="Recent commits. 7f63a29 applied-ai-learning-hub Add reorganized Python guides (06 to 10) 2026-12-28. 3e8e61d applied-ai-learning-hub Add reorganized Python guides (01 to 05) 2026-12-28. 6f6deb6 applied-ai-learning-hub Clean up legacy ML files and add updated ML study map 2026-12-28. 7337c60 applied-ai-learning-hub Remove remaining legacy 01-python guides and old DSA roadmap 2026-12-28. 4c34432 applied-ai-learning-hub Remove legacy 01-python notes (01 to 06) before reorganization 2026-12-28"></picture></a>
+<a href="https://github.com/SonaniAkshit?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img width="100%" src="./profile/cards/about-dark.svg" alt="Recent commits. 5b140ed applied-ai-learning-hub chore: restructure repo into phase folders and add Phases 02, 03, 04,… 2026-12-28. 6268ab0 applied-ai-learning-hub Add end-to-end machine learning project notebook 2026-12-27. 27df983 applied-ai-learning-hub Add neural networks and transformers with PyTorch 2026-12-27. e4af1a2 applied-ai-learning-hub Add Multinomial Naive Bayes implementation and notes 2026-12-27. 67a9fc0 applied-ai-learning-hub Add PCA and UMAP dimensionality reduction notes 2026-12-27"></picture></a>
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Public GitHub · Commits 119, PRs 0, Issues 0, Stars 73, Repos 16, followers 13"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Public code PHP 30%, Java 25%, HTML 17%, CSS 16%, Python 5%, Other 7%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img width="49%" src="./profile/cards/stats-dark.svg" alt="Public GitHub · Commits 155, PRs 0, Issues 0, Stars 73, Repos 16, followers 13"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img width="49%" src="./profile/cards/languages-dark.svg" alt="Public code Jupyter Notebook 72%, PHP 8%, Java 7%, HTML 5%, CSS 5%, Other 3%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 125 contributions, current streak 1 days, longest 24 days Nov 29 - Dec 22"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img width="100%" src="./profile/cards/streak-dark.svg" alt="Past year · 161 contributions, current streak 30 days, longest 30 days Nov 29 - Dec 28"></picture>
 </p>
 
 <p align="center">
