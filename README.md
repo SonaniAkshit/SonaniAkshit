@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/SonaniAkshit?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img width="100%" src="./profile/cards/about-dark.svg" alt="Recent commits. 6b849c3 applied-ai-learning-hub Remove 88 tracked files (including .gitignore and Phase 01 ML noteboo… 2026-12-29. 5b140ed applied-ai-learning-hub chore: restructure repo into phase folders and add Phases 02, 03, 04,… 2026-12-28. 6268ab0 applied-ai-learning-hub Add end-to-end machine learning project notebook 2026-12-27. 27df983 applied-ai-learning-hub Add neural networks and transformers with PyTorch 2026-12-27. e4af1a2 applied-ai-learning-hub Add Multinomial Naive Bayes implementation and notes 2026-12-27"></picture></a>
+<a href="https://github.com/SonaniAkshit?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img width="100%" src="./profile/cards/about-dark.svg" alt="Recent commits. 069b1d1 applied-ai-learning-hub Create a branded landing page with technology links, contact badges, … 2026-12-30. 5557d78 applied-ai-learning-hub Add AI learning hub profile README 2026-12-30. 6b849c3 applied-ai-learning-hub Remove 88 tracked files (including .gitignore and Phase 01 ML noteboo… 2026-12-29. 5b140ed applied-ai-learning-hub chore: restructure repo into phase folders and add Phases 02, 03, 04,… 2026-12-28. 6268ab0 applied-ai-learning-hub Add end-to-end machine learning project notebook 2026-12-27"></picture></a>
 </p>
 
 <p align="center">
@@ -26,8 +26,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/SonaniAkshit/applied-ai-learning-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img width="49%" src="./profile/cards/project-1-dark.svg" alt="applied-ai-learning-hub · Last push on 2026-12-29 · 0 stars"></picture></a>
-<a href="https://github.com/SonaniAkshit/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img width="49%" src="./profile/cards/project-2-dark.svg" alt="portfolio · Last push on 2026-12-19 · 0 stars"></picture></a>
+<a href="https://github.com/SonaniAkshit/applied-ai-learning-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img width="49%" src="./profile/cards/project-1-dark.svg" alt="applied-ai-learning-hub · A hands-on Applied AI Engineering learning hub covering LLMs, RAG, Agentic AI, evaluation, and production systems thr... · 0 stars"></picture></a>
+<a href="https://github.com/SonaniAkshit/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img width="49%" src="./profile/cards/project-2-dark.svg" alt="portfolio · My personal portfolio showcasing Applied AI and GenAI engineering projects, technical skills, hands-on experiments, a... · 0 stars"></picture></a>
 </p>
 
 <p align="center">
